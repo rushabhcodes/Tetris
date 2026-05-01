@@ -1,0 +1,36 @@
+{
+	"pcb_placements": [
+		{
+			"selector": "DISPLAY",
+			"center": {
+				"x": 0.23572420073668,
+				"y": 10.464235768262732
+			},
+			"relative_to": "group_center"
+		},
+		{
+			"selector": "R4",
+			"center": {
+				"x": -9.071528463474529,
+				"y": 25.206063166052793
+			},
+			"relative_to": "group_center"
+		},
+		{
+			"selector": "POWER SWITCH",
+			"center": {
+				"x": -12.09639589226521,
+				"y": 18.071528463474586
+			},
+			"relative_to": "group_center"
+		},
+		{
+			"selector": "R2",
+			"center": {
+				"x": -6,
+				"y": 20
+			},
+			"relative_to": "group_center"
+		}
+	]
+}
