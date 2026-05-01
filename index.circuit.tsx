@@ -10,7 +10,12 @@ import { SWITCH } from "imports/SWITCH";
 import { sel } from "tscircuit";
 
 export default () => (
-	<board height="53.08mm" width="31.67mm">
+	<board
+		height="53.08mm"
+		width="31.67mm"
+		minViaPadDiameter={2.5}
+		minViaHoleDiameter={1}
+	>
 		<DISPLAY
 			name="DISPLAY"
 			pcbX="1mm"
